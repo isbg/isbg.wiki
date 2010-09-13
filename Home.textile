@@ -42,7 +42,7 @@ h1(#features). Features
 * Highly configurable
 * Sensible defaults so you don't have to do any configuring :-)
 
-h2 New in 0.98
+h2. New in 0.98
 
 * Special flags to teach Spamassassin Ham and Spam
 * Possibility to skip spam detection to stick only to the teach feature
