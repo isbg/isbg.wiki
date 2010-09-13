@@ -4,7 +4,8 @@ isbg is a script that makes it easy to scan an IMAP inbox for spam using SpamAss
 
 Unlike the normal mode of deployments for SpamAssassin, isbg does not need to be involved in mail delivery, and can run on completely different machines to where your mailbox actually is.
 
-    Current version is 0.97 - 26 March 2003
+* Current *stable* version is 0.97 - 26 March 2003
+* Current *development* version is 0.98RC2 - 27 November 2009
 
 There is a Yahoo group - "imapspambegone":http://tech.groups.yahoo.com/group/imapspambegone/ for discussion and questions.                                                                                          
 
@@ -40,6 +41,12 @@ h1(#features). Features
 * Is not involved in the mail delivery process, and so can run on any machine that can contact your IMAP server
 * Highly configurable
 * Sensible defaults so you don't have to do any configuring :-)
+
+h2 New in 0.98
+
+* Special flags to teach Spamassassin Ham and Spam
+* Possibility to skip spam detection to stick only to the teach feature
+* Compatibility with Python 2.4, 2.5, 2.6.
 
 h1(#bugs). Bugs
 
