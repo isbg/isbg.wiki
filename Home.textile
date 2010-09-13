@@ -11,6 +11,7 @@ There is a Yahoo group - "imapspambegone":http://tech.groups.yahoo.com/group/ima
 h1. Table of Contents
 
 * "Features":#features
+* "Bugs":#bugs
 * "Does it work?":#work
 * "Installation":#installation
 * "Your first run":#firstRun
@@ -39,6 +40,12 @@ h1(#features). Features
 * Is not involved in the mail delivery process, and so can run on any machine that can contact your IMAP server
 * Highly configurable
 * Sensible defaults so you don't have to do any configuring :-)
+
+h1(#bugs). Bugs
+
+No bugs none at the moment. Find one? Please fill a report on "the isbg tracker":http://redmine.ookook.fr/projects/isbg
+
+You can request or discuss feature there.
 
 h1(#work). Does it work?
 
