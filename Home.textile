@@ -97,8 +97,6 @@ bc.    $ isbg.py --help
       --nostats             Don't print stats
       --exitcodes           Use different exitcodes (see doc)
     (Your inbox will remain untouched unless you specify --flag or --delete)
-      
-    See http://www.rogerbinns.com/isbg for more details
 
 h2. Do your first run.
 
