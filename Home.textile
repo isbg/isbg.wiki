@@ -1,3 +1,3 @@
 h1. IMAP Spam Begone (isbg)
 
-The main wiki for isbg is here: http://redmine.ookook.fr/projects/isbg
+The main wiki for isbg is here: "http://redmine.ookook.fr/projects/isbg":http://redmine.ookook.fr/projects/isbg
