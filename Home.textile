@@ -77,7 +77,7 @@ Run isbg with the --help option to see what options are available:
 bc.    $ isbg.py --help
     isbg: IMAP Spam begone 0.97-26Mar03
     All options are optional
-
+   
       --imaphost hostname   IMAP server name [localhost]
       --ssl                 Make an SSL connection to the IMAP server
       --imapuser username   Who you login as [rogerb]
@@ -97,7 +97,7 @@ bc.    $ isbg.py --help
       --nostats             Don't print stats
       --exitcodes           Use different exitcodes (see doc)
     (Your inbox will remain untouched unless you specify --flag or --delete)
-
+      
     See http://www.rogerbinns.com/isbg for more details
 
 h2. Do your first run.
@@ -142,7 +142,7 @@ h1(#password). Saving your password
 If you don't want isbg to prompt you for your password each time, you can specify the --savepw option. This will save the password in a file in your home directory. The file is named .isbg-XXXX where XXXX is a 16 byte identifier based on the IMAP host, username and port number (the same as for the multiple accounts description above). You can override the filename with --passwordfilename
 
 The password is obfuscated, so anyone just looking at the contents won't be able to see what it is. However, if they study the code to isbg then they will be able to figure out how to de-obfuscate it, and recover the original password. (isbg needs the original password each time it is run as well).
-
+                                                                                                                                                                                                                    
 Consequently you should regard this as providing minimal protection if someone can read the file.
 
 h1(#ssl). SSL
@@ -220,7 +220,7 @@ h1(#todo). Todo list
 h1(#contact). Contact and about
 
 This software was written by Roger Binns <rogerb@rogerbinns.com> and is maintained by Thomas Lecavelier <thomas@lecavelier.name> since november 2009.
-
+                                                                                                                                                                                                                    
 h1(#license). License
 
 As said by Roger Binns when he hang over isbg to Thomas Lecavelier:  " You may use isbg under any OSI approved open source license such as those listed at http://opensource.org/licenses/alphabetical "
